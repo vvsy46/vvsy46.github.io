@@ -1,0 +1,25 @@
+<!-- 검색엔진이 사이트 주인을 '보안 연구원'으로 인식하도록 홈에 Person 구조화 데이터 추가 -->
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Seungyeon Park",
+  "alternateName": ["박승연", "vvsy46", "oshackerwott"],
+  "jobTitle": "Security Researcher",
+  "description": "Security researcher specializing in vulnerability research and exploit development. Pwn2Own Automotive 2026 winner.",
+  "url": "{{ site.url }}/",
+  "image": "{{ site.url }}{{ site.avatar }}",
+  "knowsAbout": ["Vulnerability Research", "Exploit Development", "Linux Kernel Security", "Windows Kernel Security", "Embedded Security"],
+  "award": "Pwn2Own Automotive 2026 Winner (Team BoB::TakeDown)",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Inha University"
+  },
+  "sameAs": [
+    "https://github.com/vvsy46",
+    "https://www.linkedin.com/in/seungyeon-park/"
+  ]
+}
+</script>
+{% endif %}

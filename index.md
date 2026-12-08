@@ -1,6 +1,6 @@
 ---
 layout: page
-title: whoami
+title: Security Researcher
 permalink: /
 ---
 
@@ -86,7 +86,7 @@ permalink: /
 ---
 
 # <span class="term-symbol">$</span> <span class="term-cmd">uname -a</span>
-> * `Seungyeon Park (sy46 | oshackerwott)`
+> * `Seungyeon Park`
 > * `Inha University Computer Science & Engineering`
 > * `GPA`  `4.18/4.5`
 > * `OPIc IH` (26.01)
