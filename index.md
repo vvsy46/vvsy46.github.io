@@ -195,5 +195,5 @@ permalink: /
 ---
 
 # <span class="term-symbol">$</span> <span class="term-cmd">Awards</span>
-> * `Team BoB::Takedown | Pwn2own Automotive 2026 Winner (Charx-SEC-31XX, Grizzl-e)`
+> * `Team BoB::Takedown | Pwn2own Automotive 2026 Winner (Charx-SEC-31XX, Grizzl-e)` [→ Results](/posts/Pwn2Own-Automotive-2026/)
 > * `Team Three-Piece | Inha Univ Capstone`

@@ -1,9 +1,69 @@
 ---
-title: "Pwn2Own Automotive 2026 Results"
+title: "Pwn2Own Automotive 2026 Results - BoB::Takedown"
 date: 2026-09-07 22:50:00 +0900
 categories: [Pwn2Own]
-tags: [Pwn2Own, Automotive]
+tags: [Pwn2Own, Automotive, ZDI, EV Charger, Phoenix Contact, Grizzl-E]
+pin: true
 ---
+
+<style>
+  .p2o-board { overflow-x: auto; margin: 1rem 0 1.5rem; }
+  .p2o-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.92rem; }
+  .p2o-table thead th {
+    text-align: left; font-weight: 600; font-size: 0.72rem; text-transform: uppercase;
+    letter-spacing: 0.05em; color: var(--text-muted-color, #8a8a8a);
+    padding: 0.5rem 0.9rem; border-bottom: 1px solid var(--main-border-color, #e6e6e6); white-space: nowrap;
+  }
+  .p2o-table tbody td { padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--main-border-color, #eee); }
+  .p2o-table tbody tr:last-child td { border-bottom: none; }
+  .p2o-table .prize { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 700; white-space: nowrap; }
+  .p2o-badge {
+    display: inline-block; padding: 0.15rem 0.5rem; border-radius: 6px; font-size: 0.7rem; font-weight: 700;
+    background: rgba(34, 197, 94, 0.18); color: #22c55e; white-space: nowrap;
+  }
+  .p2o-stats { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 0.5rem; }
+  .p2o-stat {
+    flex: 1 1 140px; padding: 0.8rem 1rem; border-radius: 10px;
+    border: 1px solid var(--main-border-color, #e6e6e6);
+  }
+  .p2o-stat .num { font-size: 1.5rem; font-weight: 700; color: #7dd3fc; line-height: 1.2; }
+  .p2o-stat .label { font-size: 0.75rem; color: var(--text-muted-color, #8a8a8a); text-transform: uppercase; letter-spacing: 0.05em; }
+</style>
+
+## Results
+
+At **Pwn2Own Automotive 2026**, our team **BoB::Takedown** successfully exploited two EV chargers.
+
+<div class="p2o-stats" markdown="0">
+  <div class="p2o-stat"><div class="num">$21,750</div><div class="label">Total Prize</div></div>
+  <div class="p2o-stat"><div class="num">2 / 2</div><div class="label">Successful Targets</div></div>
+  <div class="p2o-stat"><div class="num">5.75</div><div class="label">Master of Pwn Points</div></div>
+</div>
+
+<div class="p2o-board" markdown="0">
+<table class="p2o-table">
+  <thead>
+    <tr><th>Target</th><th>Result</th><th>Prize</th><th>Points</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Grizzl-E Smart 40A</td>
+      <td><span class="p2o-badge">SUCCESS</span> 2 bugs (1 collision)</td>
+      <td class="prize">$15,000</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>Phoenix Contact CHARX SEC-3150</td>
+      <td><span class="p2o-badge">SUCCESS</span> 3 bugs (2 collisions)</td>
+      <td class="prize">$6,750</td>
+      <td>2.75</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+
+The rest of this post walks through our CHARX SEC-3150 entry.
 
 ## Target Overview
 - Vendor: Phoenix Contact
