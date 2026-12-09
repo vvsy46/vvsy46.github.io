@@ -2,7 +2,7 @@
 title: "Pwn2Own Automotive 2026 Results - BoB::Takedown"
 date: 2026-09-07 22:50:00 +0900
 categories: [Pwn2Own]
-tags: [Pwn2Own, Automotive, ZDI, EV Charger, Phoenix Contact, Grizzl-E]
+tags: [Pwn2Own, Automotive]
 pin: true
 ---
 
